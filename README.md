@@ -4,8 +4,6 @@ A lightweight Python command-line application that manages a hospital triage wai
 
 Patients are attended according to their triage level: critical patients first, followed by urgent and standard patients. Within the same priority level, patients are served in their order of arrival.
 
-This project was developed as part of an educational assignment at **4Geeks Academy**.
-
 ## Features
 
 - **Patient registration:** Add patients with a name, triage level, and arrival timestamp.
