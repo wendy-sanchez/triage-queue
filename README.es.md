@@ -4,8 +4,6 @@ Aplicación ligera de línea de comandos desarrollada en Python para gestionar u
 
 Los pacientes son atendidos según su nivel de triaje: primero los pacientes críticos, después los urgentes y, finalmente, los estándar. Dentro de un mismo nivel de prioridad, se respeta el orden de llegada.
 
-Este proyecto se desarrolló como parte de una actividad educativa de **4Geeks Academy**.
-
 ## Funcionalidades
 
 - **Registro de pacientes:** Añadir pacientes con nombre, nivel de triaje y fecha y hora de llegada.
